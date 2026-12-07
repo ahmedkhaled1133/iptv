@@ -1,11 +1,11 @@
 {
- "versionCode": 36,
- "versionName": "3.15",
- "apk": "https://ahmedkhaled1133.github.io/iptv/1-iptv-3.15.bin",
- "apkFallback": "https://ahmedkhaled1133.github.io/iptv/1-iptv-3.15.bin",
- "sha256": "8f26c191b9b460d958185963a8cffa86d42172cd48656abec277c80c0b19f462",
- "size": 7244114,
- "notes": "اسم جديد ولوجو وألوان جديدة، شاشة رئيسية أبسط، وقايمة قنوات أهدى.",
+ "versionCode": 37,
+ "versionName": "3.16",
+ "apk": "https://ahmedkhaled1133.github.io/iptv/1-1-iptv-3.16.bin",
+ "apkFallback": "https://ahmedkhaled1133.github.io/iptv/1-1-iptv-3.16.bin",
+ "sha256": "ec0ab7d8bb1f544d24099d9c3f5bb70df5fe371102f2999955bffc396424c126",
+ "size": 7250588,
+ "notes": "إصلاح أيقونة التطبيق: اللوجو بقى ظاهر صح على أيقونة إشارة.",
  "log": [
   {
    "code": 26,
@@ -61,6 +61,11 @@
    "code": 36,
    "v": "3.15",
    "notes": "التطبيق بقى اسمه إشارة: لوجو وألوان جديدة، ثلاثة تبويبات، دليل البرامج في الهيدر، زرار كمّل آخر قناة، وإصلاحات."
+  },
+  {
+   "code": 37,
+   "v": "3.16",
+   "notes": "إصلاح أيقونة التطبيق: اللوجو بقى ظاهر صح على أيقونة إشارة."
   }
  ]
 }
